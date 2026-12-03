@@ -18,7 +18,7 @@ Nothing is placed in the editor: the whole game is code.
 |---|---|
 | **Playable build** | `https://zeditya.github.io/hue-massacre/` |
 | **AI chat history (PDF)** | `docs/AI_CHAT_HISTORY.pdf` |
-| **Video walkthrough (20+ min)** | `[[PASTE YOUTUBE LINK HERE]]` |
+| **Video walkthrough (20+ min)** | `https://youtu.be/oh_7QDCscx8` |
 | **Source** | `https://github.com/zeditya/hue-massacre` |
 
 ---
